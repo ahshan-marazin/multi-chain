@@ -1,0 +1,14 @@
+<div class="wallet-container">
+  <h2>Multi-Chain Wallet Generator</h2>
+  <button (click)="fetchWallets()">Generate Wallets</button>
+  <div *ngIf="wallets">
+    <h3>Mnemonic</h3>
+    <pre>{{ wallets.mnemonic }}</pre>
+    <h3>Addresses</h3>
+    <ul>
+      <li><strong>BTC Testnet:</strong> {{ wallets.btcTestnet }}</li>
+      <li><strong>ETH Sepolia:</strong> {{ wallets.ethSepolia }}</li>
+      <li><strong>TRON Nile:</strong> {{ wallets.tronNile }}</li>
+    </ul>
+  </div>
+</div>
